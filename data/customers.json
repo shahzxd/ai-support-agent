@@ -1,0 +1,5 @@
+[
+  {"id": "C001", "name": "Aoife Murphy", "email": "aoife@brightshop.example", "plan": "Enterprise", "open_tickets": 1, "notes": "B2B eCommerce client, checkout API integration"},
+  {"id": "C002", "name": "Liam O'Connor", "email": "liam@northtrade.example", "plan": "Business", "open_tickets": 0, "notes": "Uses ERP sync"},
+  {"id": "C003", "name": "Sara Khan", "email": "sara@gulfparts.example", "plan": "Enterprise", "open_tickets": 2, "notes": "Reports slow catalogue imports"}
+]
